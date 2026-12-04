@@ -1,7 +1,7 @@
 # Subtitle Translator for Kodi
 
 [![GitHub Release](https://img.shields.io/github/v/release/yeager/kodi-subtitle-translator?label=version)](https://github.com/yeager/kodi-subtitle-translator/releases)
-[![Transifex](https://img.shields.io/badge/translations-Transifex-blue)](https://app.transifex.com/danielnylander/kodi-subtitle-translator/)
+[![Transifex](https://img.shields.io/badge/translations-Transifex-blue)](https://www.danielnylander.se/translations)
 [![License](https://img.shields.io/badge/license-GPL--3.0-green)](LICENSE)
 
 Automatically translate embedded and external subtitles in Kodi to your preferred language. Supports 9 translation services with automatic fallback and context-aware translation using media metadata.
@@ -114,7 +114,7 @@ For a language missing from the lists, choose **Other language** for the target 
 
 ## Translations
 
-UI translations managed via [Transifex](https://app.transifex.com/danielnylander/kodi-subtitle-translator/). The checked-in runtime catalogs are English and Swedish. Addon summary/description metadata is translated into 25 languages; that is separate from UI translation coverage.
+UI translations managed via [Transifex](https://www.danielnylander.se/translations). The checked-in runtime catalogs are English and Swedish. Addon summary/description metadata is translated into 25 languages; that is separate from UI translation coverage.
 
 ## License
 
